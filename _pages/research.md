@@ -28,39 +28,39 @@ The group focuses on building reliable, scalable, and intelligent software syste
 
 ### Projects Supervised by Bert Lagaisse
 
-- **CODEGUARD**  
-  Safe deployment of AI code assistants in software development
+- [**CODEGUARD: Safe deployment of AI code assistants in software development**](https://research.kuleuven.be/portal/en/project/3E260103) 
 
-- **Bug Analysis and Debugging Support for Decentralized Applications (DApps)**
+- [**Bug Analysis and Debugging Support for Decentralized Applications (DApps)**](https://research.kuleuven.be/portal/en/project/3E260084)
 
-- **Ecosystem Analysis and Bug Prediction for Smart Contracts**
+- [**Ecosystem Analysis and Bug Prediction for Smart Contracts**](https://research.kuleuven.be/portal/en/project/3E250704)
 
-- **AI-enhanced Bug Detection and Code Generation**
+- [**AI-enhanced Bug Detection and Code Generation**](https://research.kuleuven.be/portal/en/project/3E241199)
 
-- **Detecting and Predicting Bugs in Embedded Software with AI**  
-  Deep learning-based automated vulnerability detection in source code
+- [**Detecting and Predicting bugs in embedded software with AI: Deep Learning based Automated Vulnerability Detection in Source Code info Type Project**](https://research.kuleuven.be/portal/en/project/3E241142)  
 
-- **Improving the Development of Web Applications with Machine Learning**
+- [**Improving the Development of Web Applications with Machine Learning**](https://research.kuleuven.be/portal/en/project/3E230834)
 
-- **A Unifying, Distributed Data Processing Middleware for Heterogeneous Privacy-Enhancing Techniques**
-
-- **Intelligent and Agile Engineering of Secure Distributed Software for Enterprise and Industry**
+- [**Intelligent and Agile Engineering of Secure Distributed Software for Enterprise and Industry**](https://research.kuleuven.be/portal/en/project/3E221032)
 
 ---
 
 ### Projects Co-Supervised by Bert Lagaisse
 
-- **SODISA**  
-  Scalable Software Development and Infrastructure for Self-sovereign Applications
+- [**SODISA: Scalable Software Development and Infrastructure for Self-sovereign Applications**](https://research.kuleuven.be/portal/en/project/3E250629)
 
-- **Client-centric Replication for the Decentralized Web**
+- [**Client-centric Replication for the Decentralized Web**](https://research.kuleuven.be/portal/en/project/3E180528)
 
 ---
 
 ### Projects Supervised by Dave singelée
 
-- **Realization of secure IoT systems**  
-  The long-term research objective of this project is to design novel security and privacy solutions for IoT and cyber-physical (CP) systems, with a particular emphasis on system security. The research activities are organized into four research lines: - security of wireless communication networks - secure localization techniques - security lifecycle management - secure medical systems
+- [**AI-enhanced over-the-air fuzzing of cellular networks**](https://research.kuleuven.be/portal/en/project/3E261061)
+
+- [**Over-the-Air Fuzzing of IoT Protocols**](https://research.kuleuven.be/portal/en/project/3E260831)
+
+- [**Automating Security Evaluations for Medical Devices by Fuzzing Application-Layer Bluetooth Low Energy Protocols**](https://research.kuleuven.be/portal/en/project/3E250970)
+
+- [**Realization of secure IoT systems**](https://research.kuleuven.be/portal/en/project/3E250434) 
 
 ---
 

@@ -8,14 +8,14 @@ permalink: /industry/
 
 # Industry Collaborations
 
-The Secure Systems Lab actively collaborates with industry partners to address
+The DNet GT Lab actively collaborates with industry partners to address
 real-world challenges in software engineering, cybersecurity, AI-assisted development,
 smart contracts, and software quality assurance.
 
 Our collaborations focus on transforming research outcomes into practical tools,
 methodologies, and technologies that provide measurable industrial impact.
 
----
+<!-- ---
 
 ## Featured Collaborations
 
@@ -80,7 +80,7 @@ methodologies, and technologies that provide measurable industrial impact.
 
 <br><br>
 
-{% endfor %}
+{% endfor %} -->
 
 ---
 

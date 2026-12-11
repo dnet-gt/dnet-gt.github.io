@@ -101,6 +101,24 @@
   education1: MSc at <a href="https://basu.ac.ir/en/">Bu-Ali Sina University</a>
   education2: cybersecurity researcher
 
+- name: Ratnaker Gautam
+  photo: ratnaker-gautam.png
+  role: phd
+  info: PhD student
+  # email: email
+  number_educ: 2
+  education1: MSc at <a href="https://www.qmul.ac.uk/">Queen Mary University of London</a>
+  education2: Machine learning researcher at <a href="https://cambridgesciencepark.co.uk/directory/huawei-uk-research-centre/">Huawei</a>
+
+- name: Gangsong (Brian) Zhou
+  photo: gangsong-zhou.jpg
+  role: phd
+  info: PhD student
+  # email: email
+  number_educ: 2
+  education1: MSc at <a href="https://www.birmingham.ac.uk/">University of Birmingham</a>
+  education2: Senior Cyber Security Specialist at <a href="https://www.sbdautomotive.com/">SBD Automotive</a>
+
 - name: "This could be you !"
   photo: rock.jpg
   role: phd
