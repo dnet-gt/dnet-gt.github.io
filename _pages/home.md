@@ -13,6 +13,8 @@ permalink: /
 
 DNet GT is the team of [DistriNet](https://distrinet.cs.kuleuven.be), KU Leuven's research unit on distributed and secure software, at the [Group T Leuven Campus](https://www.kuleuven.be/english/campuses/group-t-leuven-campus/index.html).
 
+{% include distrinet-logo.html %}
+
 **IDEAS** is our applied research unit on intelligent and distributed e-application security, started at Group T by Prof. Bert Lagaisse. The research focuses on intelligent solutions for both the technical problems as well as people problems in secure software engineering of web-based applications.
 
 In many application domains, development teams of software-intensive systems struggle to deliver secure software on time. Considering the many security issues reported every day, and considering the lack of personnel at many software development companies, applied research must address important key system architectures that suffer the most of this lack of security-awareness.

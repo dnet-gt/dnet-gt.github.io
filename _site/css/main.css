@@ -8025,4 +8025,24 @@ pubtit {
   margin-right: 14px;
 }
 
+/* KU Leuven DistriNet logo, in the footer and on the home page */
+.distrinet-logo {
+  display: block;
+  max-width: 260px;
+  margin: 12px 0;
+}
+
+.distrinet-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 0;
+}
+
+#homeid .distrinet-logo {
+  max-width: 340px;
+  margin: 18px 0 22px;
+}
+
 /*# sourceMappingURL=main.css.map */
