@@ -3,6 +3,7 @@ layout: post
 title: "CodeGuard project kickoff"
 date: 2026-05-21
 author: "Pooya Rostami Mazrae"
+topic: "Project"
 ---
 
 # CodeGuard

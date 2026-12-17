@@ -3,6 +3,7 @@ layout: post
 title: "Welcome to the DNet GT Website"
 date: 2026-05-07
 author: "Pooya Rostami Mazrae"
+topic: "News"
 ---
 
 # Welcome

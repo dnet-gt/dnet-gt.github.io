@@ -1,0 +1,32 @@
+---
+layout: default
+---
+<div class="col-sm-12">
+    {{ content }}
+
+    <div class="blog-cards">
+        {% for post in site.posts %}
+        {% assign topic = post.topic | default: "News" %}
+        {% assign first_paragraph = post.content | split: "<p>" | slice: 1 | first | split: "</p>" | first %}
+        {% assign summary = post.summary | default: first_paragraph | strip_html | normalize_whitespace %}
+        <article class="blog-card blog-card--{{ topic | slugify }}">
+            <div class="blog-card-cover">
+                {% if post.image %}
+                <img src="{{ post.image | relative_url }}" alt="" />
+                {% endif %}
+                <span class="blog-card-topic">{{ topic | escape }}</span>
+            </div>
+            <div class="blog-card-body">
+                <time class="blog-card-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+                <h2 class="blog-card-title">
+                    <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+                </h2>
+                <p class="blog-card-summary">{{ summary | truncate: 240 }}</p>
+                {% if post.author %}
+                <p class="blog-card-author">{{ post.author | escape }}</p>
+                {% endif %}
+            </div>
+        </article>
+        {% endfor %}
+    </div>
+</div>

@@ -3,6 +3,7 @@ layout: post
 title: "Unbreaking Access Control in the Age of AI Coding Agents"
 date: 2026-05-31
 author: "Pooya Rostami Mazrae"
+topic: "Event"
 ---
 
 Artificial Intelligence is rapidly transforming software development. AI coding agents are increasingly being used to generate, modify, and maintain software systems, promising substantial productivity gains. However, their growing adoption also raises important security concerns. Can AI coding agents effectively identify and repair access control vulnerabilities, or do they risk introducing new security flaws?

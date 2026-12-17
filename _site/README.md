@@ -103,6 +103,20 @@ Example:
 2026-05-07-first-post.md
 ```
 
+Each post appears as a card on the Blog page. These front matter fields control the card:
+
+```yaml
+---
+layout: post
+title: "Post title"
+date: 2026-05-07
+author: "Author name"
+topic: "News"                        # News, Publication, Event or Project; sets the label and colour
+image: /images/blog/my-photo.jpg     # optional cover image; a network pattern is used without it
+summary: "One or two sentences."     # optional; the first paragraph is used without it
+---
+```
+
 ---
 
 ## Technologies

@@ -15,7 +15,8 @@ smart contracts, and software quality assurance.
 Our collaborations focus on transforming research outcomes into practical tools,
 methodologies, and technologies that provide measurable industrial impact.
 
-<!-- ---
+{% comment %} Example collaborations: remove the comment tags once the data is real
+---
 
 ## Featured Collaborations
 
@@ -80,7 +81,8 @@ methodologies, and technologies that provide measurable industrial impact.
 
 <br><br>
 
-{% endfor %} -->
+{% endfor %}
+{% endcomment %}
 
 ---
 

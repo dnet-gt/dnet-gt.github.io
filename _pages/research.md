@@ -52,7 +52,7 @@ The group focuses on building reliable, scalable, and intelligent software syste
 
 ---
 
-### Projects Supervised by Dave singelée
+### Projects Supervised by Dave Singelée
 
 - [**AI-enhanced over-the-air fuzzing of cellular networks**](https://research.kuleuven.be/portal/en/project/3E261061)
 

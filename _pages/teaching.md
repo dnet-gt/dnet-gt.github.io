@@ -8,7 +8,7 @@ permalink: /teaching/
 
 ## Teaching
 
-The following courses are coordinated and thought by DNet GT lab members.
+The following courses are coordinated and taught by DNet GT lab members.
 
 ### 2026-2027
 

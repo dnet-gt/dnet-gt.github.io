@@ -4,18 +4,18 @@
   info: Professor
   # email: bert.lagaisse@kuleuven.be
   number_educ: 4
-  education1: Associate professor <a href="https://www.kuleuven.be/wieiswie/en/unit/regional/51267666">Faculty of Engineering Technology at KU Lueven Group T</a>
+  education1: Associate professor <a href="https://www.kuleuven.be/wieiswie/en/unit/regional/51267666">Faculty of Engineering Technology at KU Leuven Group T</a>
   education2: Coordinator of <a href="https://www.kuleuven.be/wieiswie/en/unit/regional/55685458">Research and Education - Electronics-ICT, Group T Leuven Campus</a>
   education3: Coordinator of <a href="https://www.kuleuven.be/wieiswie/en/unit/regional/55685438">Research and Education - Electronics-ICT, De Nayer (Sint-Katelijne-Waver) Campus</a>
   education4: Head of the <a href="https://www.kuleuven.be/wieiswie/en/unit/regional/58580469">Subdivision 24, Group T Leuven Campus</a>
 
-- name: Dave singelée
+- name: Dave Singelée
   photo: dave-singelee.jpg
   role: head
   info: Professor
   # email: dave.singelee@kuleuven.be
   number_educ: 2
-  education1: Associate professor <a href="https://www.kuleuven.be/wieiswie/en/unit/regional/51267666">Faculty of Engineering Technology at KU Lueven Group T</a>
+  education1: Associate professor <a href="https://www.kuleuven.be/wieiswie/en/unit/regional/51267666">Faculty of Engineering Technology at KU Leuven Group T</a>
   education2: Head of the <a href="https://www.kuleuven.be/wieiswie/en/unit/regional/58817533">Subdivision 25, Group T Leuven Campus</a>
 
 - name: Pooya Rostami Mazrae
@@ -122,7 +122,7 @@
 - name: "This could be you !"
   photo: rock.jpg
   role: phd
-  info: See <a href="http://www.securesystems-lab.github.io/vacancies">openings</a> for more info
+  info: See <a href="/vacancies/">openings</a> for more info
   # email: email
   number_educ: 0
   education1:
