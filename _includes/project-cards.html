@@ -1,0 +1,16 @@
+<div class="card-grid card-grid--projects">
+    {% for project in include.projects %}
+    <article class="card card--{{ project.area | slugify }}">
+        <div class="card-cover">
+            <span class="card-label">{{ project.area | escape }}</span>
+        </div>
+        <div class="card-body">
+            <span class="card-meta">{{ project.period }}</span>
+            <h4 class="card-title">
+                <a href="{{ project.url }}">{{ project.title | escape }}</a>
+            </h4>
+            <p class="card-summary">{{ project.summary | escape }}</p>
+        </div>
+    </article>
+    {% endfor %}
+</div>

@@ -1,0 +1,85 @@
+# Research projects, shown as cards on the Research page.
+# area sets the label and colour: AI & Security, Decentralized Apps, Web & Cloud or Wireless & IoT
+- heading: Projects Supervised by Bert Lagaisse
+  projects:
+    - title: "CODEGUARD: Safe deployment of AI code assistants in software development"
+      url: https://research.kuleuven.be/portal/en/project/3E260103
+      area: AI & Security
+      period: 2026–2029
+      summary: Helps software companies in Flanders use AI code assistants safely, through guardrails, recommendations and hands-on training.
+
+    - title: Bug Analysis and Debugging Support for Decentralized Applications (DApps)
+      url: https://research.kuleuven.be/portal/en/project/3E260084
+      area: Decentralized Apps
+      period: 2026–2030
+      summary: Debugging tools for smart contracts, including multiverse and time-travel debugging, that help developers find and understand faults.
+
+    - title: Ecosystem Analysis and Bug Prediction for Smart Contracts
+      url: https://research.kuleuven.be/portal/en/project/3E250704
+      area: Decentralized Apps
+      period: 2025–2029
+      summary: Builds datasets from open-source smart contract projects, then uses deep learning and LLMs to predict and analyse bugs.
+
+    - title: AI-enhanced Bug Detection and Code Generation
+      url: https://research.kuleuven.be/portal/en/project/3E241199
+      area: AI & Security
+      period: 2024–2028
+      summary: Predicts vulnerabilities in human-written and LLM-generated code, and studies the security risks of using AI in development.
+
+    - title: "Detecting and Predicting bugs in embedded software with AI: Deep Learning based Automated Vulnerability Detection in Source Code"
+      url: https://research.kuleuven.be/portal/en/project/3E241142
+      area: AI & Security
+      period: 2024–2028
+      summary: Deep learning models that find known and new vulnerabilities in source code and are practical enough for production use.
+
+    - title: Improving the Development of Web Applications with Machine Learning
+      url: https://research.kuleuven.be/portal/en/project/3E230834
+      area: Web & Cloud
+      period: 2023–2027
+      summary: Detects and predicts API security flaws caused by weak access control, such as broken object-level authorization.
+
+    - title: Intelligent and Agile Engineering of Secure Distributed Software for Enterprise and Industry
+      url: https://research.kuleuven.be/portal/en/project/3E221032
+      area: Web & Cloud
+      period: 2022–2024
+      summary: Early visualization of security mistakes, ML-based analytics and usable security middleware for development teams.
+
+- heading: Projects Co-Supervised by Bert Lagaisse
+  projects:
+    - title: "SODISA: Scalable Software Development and Infrastructure for Self-sovereign Applications"
+      url: https://research.kuleuven.be/portal/en/project/3E250629
+      area: Decentralized Apps
+      period: 2025–2029
+      summary: Tools, techniques and components that make decentralized applications simpler to build, safer and more scalable.
+
+    - title: Client-centric Replication for the Decentralized Web
+      url: https://research.kuleuven.be/portal/en/project/3E180528
+      area: Decentralized Apps
+      period: 2018–2023
+      summary: Replication and consensus protocols that keep data consistent between web clients, even when some cannot be trusted.
+
+- heading: Projects Supervised by Dave Singelée
+  projects:
+    - title: AI-enhanced over-the-air fuzzing of cellular networks
+      url: https://research.kuleuven.be/portal/en/project/3E261061
+      area: Wireless & IoT
+      period: 2026–2030
+      summary: Automated over-the-air fuzzing, boosted by AI, to uncover vulnerabilities in cellular network implementations.
+
+    - title: Over-the-Air Fuzzing of IoT Protocols
+      url: https://research.kuleuven.be/portal/en/project/3E260831
+      area: Wireless & IoT
+      period: 2026–2030
+      summary: Stateful fuzzing of IoT protocols for which source code or a full specification is not available.
+
+    - title: Automating Security Evaluations for Medical Devices by Fuzzing Application-Layer Bluetooth Low Energy Protocols
+      url: https://research.kuleuven.be/portal/en/project/3E250970
+      area: Wireless & IoT
+      period: 2025–2030
+      summary: Automated security testing of the Bluetooth protocols used to configure implantable cardiac defibrillators.
+
+    - title: Realization of secure IoT systems
+      url: https://research.kuleuven.be/portal/en/project/3E250434
+      area: Wireless & IoT
+      period: 2025–2027
+      summary: New security and privacy solutions for IoT and cyber-physical systems, from wireless networks to medical devices.

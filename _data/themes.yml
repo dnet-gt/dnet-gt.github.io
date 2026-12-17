@@ -1,0 +1,18 @@
+# Research themes, shown on the Home and Research pages.
+# Icons: https://getbootstrap.com/docs/3.3/components/#glyphicons
+- title: Secure and distributed software systems
+  icon: lock
+- title: Artificial intelligence for software engineering
+  icon: flash
+- title: Automated bug detection and vulnerability prediction
+  icon: search
+- title: Smart contracts and decentralized applications
+  icon: link
+- title: Privacy-enhancing technologies
+  icon: eye-close
+- title: Middleware and distributed data processing
+  icon: random
+- title: Enterprise and industrial software engineering
+  icon: briefcase
+- title: Machine learning for web and embedded software systems
+  icon: globe

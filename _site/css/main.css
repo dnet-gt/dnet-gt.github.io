@@ -7686,15 +7686,16 @@ pubtit {
   margin-right: 30px;
 }
 
-/* Blog cards */
-.blog-cards {
+/* Cards: .card-list stacks them full width (blog), .card-grid puts them side by side */
+.card-list,
+.card-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 24px;
   margin: 24px 0 48px;
 }
 
-.blog-card {
+.card {
   position: relative;
   display: flex;
   flex-direction: column;
@@ -7705,42 +7706,45 @@ pubtit {
   transition: border-color 0.15s, box-shadow 0.15s;
 }
 
-.blog-card:hover,
-.blog-card:focus-within {
+.card:hover,
+.card:focus-within {
   border-color: #158cba;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
 }
 
 /* Cover: the post's image, or the network pattern on the topic colour */
-.blog-card-cover {
+.card-cover {
   position: relative;
   flex: none;
   height: 130px;
   background: #47506b url("../images/blog/network.svg") 0 0/900px auto;
 }
 
-.blog-card--publication .blog-card-cover {
+.card--publication .card-cover,
+.card--ai-security .card-cover {
   background-color: #12607f;
 }
 
-.blog-card--event .blog-card-cover {
+.card--event .card-cover,
+.card--wireless-iot .card-cover {
   background-color: #a34a12;
 }
 
-.blog-card--project .blog-card-cover {
+.card--project .card-cover,
+.card--decentralized-apps .card-cover {
   background-color: #1f6b4f;
 }
 
 /* Show a different part of the pattern on neighbouring cards */
-.blog-card:nth-child(3n+2) .blog-card-cover {
+.card:nth-child(3n+2) .card-cover {
   background-position: -310px -90px;
 }
 
-.blog-card:nth-child(3n) .blog-card-cover {
+.card:nth-child(3n) .card-cover {
   background-position: -620px -190px;
 }
 
-.blog-card-cover img {
+.card-cover img {
   position: absolute;
   width: 100%;
   height: 100%;
@@ -7749,7 +7753,7 @@ pubtit {
   object-fit: cover;
 }
 
-.blog-card-topic {
+.card-label {
   position: absolute;
   left: 20px;
   bottom: 14px;
@@ -7761,7 +7765,7 @@ pubtit {
   border-radius: 3px;
 }
 
-.blog-card-body {
+.card-body {
   display: flex;
   flex: 1;
   flex-direction: column;
@@ -7769,30 +7773,30 @@ pubtit {
   padding: 18px 20px;
 }
 
-.blog-card-date,
-.blog-card-author {
+.card-meta,
+.card-author {
   font-size: 14px;
   color: #666;
 }
 
-.blog-card-title {
+.card-title {
   margin: 4px 0 10px;
   font-size: 21px;
   line-height: 1.3;
   overflow-wrap: break-word;
 }
 
-.blog-card-title a {
+.card-title a {
   color: #222;
 }
 
-.blog-card:hover .blog-card-title a {
+.card:hover .card-title a {
   color: #12607f;
   text-decoration: none;
 }
 
 /* Make the whole card clickable */
-.blog-card-title a::after {
+.card-title a::after {
   position: absolute;
   top: 0;
   right: 0;
@@ -7801,7 +7805,7 @@ pubtit {
   content: "";
 }
 
-.blog-card-summary {
+.card-summary {
   display: -webkit-box;
   overflow: hidden;
   margin-bottom: 14px;
@@ -7809,40 +7813,216 @@ pubtit {
   -webkit-line-clamp: 3;
 }
 
-.blog-card-author {
+.card-author {
   margin: auto 0 0;
 }
 
 /* Wider screens: cover on the left, text on the right, newest post largest */
 @media (min-width: 768px) {
-  .blog-card {
+  .card-list .card {
     flex-direction: row;
     min-height: 170px;
   }
-  .blog-card-cover {
+  .card-list .card-cover {
     width: 26%;
     height: auto;
   }
-  .blog-card-summary {
+  .card-list .card-summary {
     -webkit-line-clamp: 2;
   }
-  .blog-card:first-child {
+  .card-list .card:first-child {
     min-height: 300px;
   }
-  .blog-card:first-child .blog-card-cover {
+  .card-list .card:first-child .card-cover {
     width: 42%;
   }
-  .blog-card:first-child .blog-card-body {
+  .card-list .card:first-child .card-body {
     padding: 28px 32px;
   }
-  .blog-card:first-child .blog-card-title {
+  .card-list .card:first-child .card-title {
     margin: 6px 0 14px;
     font-size: 30px;
   }
-  .blog-card:first-child .blog-card-summary {
+  .card-list .card:first-child .card-summary {
     font-size: 18px;
     -webkit-line-clamp: 4;
   }
+}
+@media (min-width: 768px) {
+  .card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .card-grid--projects {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.card-grid--projects {
+  margin: 16px 0 36px;
+}
+
+.card-grid--projects .card-cover {
+  height: 64px;
+}
+
+.card-grid--projects .card-title {
+  font-size: 18px;
+}
+
+.card-grid--projects .card-summary {
+  display: block;
+  margin-bottom: 0;
+}
+
+/* Section heading with a link on the right */
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+}
+
+.section-head h2 {
+  margin: 0;
+}
+
+/* Home page */
+.home-banner {
+  margin: 12px 0 40px;
+  padding: 48px 40px;
+  color: #fff;
+  background-color: #12607f;
+  background-image: linear-gradient(to right, #12607f 35%, rgba(18, 96, 127, 0.2)), url("../images/blog/network.svg");
+  background-size: auto, 900px auto;
+  background-position: 0 0, right top;
+  border-radius: 6px;
+}
+
+.home-banner h1 {
+  margin: 0 0 12px;
+  color: #fff;
+}
+
+.home-banner p {
+  max-width: 560px;
+  margin-bottom: 28px;
+  font-size: 20px;
+}
+
+.home-banner a {
+  display: inline-block;
+  margin: 0 8px 8px 0;
+  padding: 9px 18px;
+  color: #fff;
+  border: 1px solid #fff;
+  border-radius: 4px;
+}
+
+.home-banner a:hover,
+.home-banner a:focus,
+.home-banner a.home-banner-main {
+  color: #12607f;
+  text-decoration: none;
+  background: #fff;
+}
+
+.home-banner a.home-banner-main:hover,
+.home-banner a.home-banner-main:focus {
+  background: #e3eff4;
+}
+
+.theme-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 14px;
+  margin: 20px 0 40px;
+  padding: 0;
+  list-style: none;
+}
+
+.theme-grid li {
+  padding: 16px;
+  line-height: 1.35;
+  color: #333;
+  background: #f1f6f8;
+  border-radius: 6px;
+}
+
+.theme-grid .glyphicon {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 22px;
+  color: #12607f;
+}
+
+/* News panel: shows 5 items, scrolls for the rest (height is set in news.html) */
+.news-panel {
+  margin: 32px 0 48px;
+  padding: 24px;
+  background: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.news-list {
+  max-height: 330px;
+  margin-top: 12px;
+  overflow-y: scroll;
+  overscroll-behavior: contain;
+}
+
+.news-entry {
+  display: flex;
+  gap: 4px 20px;
+  padding: 12px 16px 12px 0;
+  border-top: 1px solid #e2e2e2;
+}
+
+.news-date {
+  flex: 0 0 150px;
+  color: #666;
+}
+
+.news-text p {
+  margin: 0;
+}
+
+@media (max-width: 767px) {
+  .home-banner {
+    padding: 32px 22px;
+  }
+  .theme-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .news-entry {
+    flex-direction: column;
+  }
+  .news-date {
+    flex-basis: auto;
+  }
+}
+/* Team photos: cropped to the same portrait shape, keeping the face in view */
+#gridid .team-photo {
+  float: left;
+  width: 160px;
+  height: 205px;
+  margin: 8px 20px 8px 0;
+  object-fit: cover;
+  object-position: center 15%;
+}
+
+@media (max-width: 480px) {
+  #gridid .team-photo {
+    width: 120px;
+    height: 154px;
+  }
+}
+.team-links {
+  margin: 6px 0;
+}
+
+.team-links a {
+  margin-right: 14px;
 }
 
 /*# sourceMappingURL=main.css.map */

@@ -1,0 +1,22 @@
+{% assign post = include.post %}
+{% assign topic = post.topic | default: "News" %}
+{% assign first_paragraph = post.content | split: "<p>" | slice: 1 | first | split: "</p>" | first %}
+{% assign summary = post.summary | default: first_paragraph | strip_html | normalize_whitespace %}
+<article class="card card--{{ topic | slugify }}">
+    <div class="card-cover">
+        {% if post.image %}
+        <img src="{{ post.image | relative_url }}" alt="" />
+        {% endif %}
+        <span class="card-label">{{ topic | escape }}</span>
+    </div>
+    <div class="card-body">
+        <time class="card-meta" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+        <h3 class="card-title">
+            <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+        </h3>
+        <p class="card-summary">{{ summary | truncate: 240 }}</p>
+        {% if post.author %}
+        <p class="card-author">{{ post.author | escape }}</p>
+        {% endif %}
+    </div>
+</article>

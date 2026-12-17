@@ -1,11 +1,34 @@
-<div class="well">
-    <h4>News</h4>
+<section id="newsid" class="news-panel" aria-labelledby="news-heading">
+    <div class="section-head">
+        <h2 id="news-heading">News</h2>
+        <a href="{{ '/allnews/' | relative_url }}">See all news</a>
+    </div>
 
-    {% for article in site.data.news limit:9 %}
-    <p>{{ article.date }}<br />{{ article.headline | markdownify}}</p>
-    {% endfor %}
+    <div class="news-list" tabindex="0" role="region" aria-label="News items, scroll for older news">
+        {% for article in site.data.news %}
+        <div class="news-entry">
+            <div class="news-date">{{ article.date }}</div>
+            <div class="news-text">{{ article.headline | markdownify }}</div>
+        </div>
+        {% endfor %}
+    </div>
+</section>
 
-    <h4>
-        <a href="{{ '/allnews/' | relative_url }}">see all News</a>
-    </h4>
-</div>
+<script>
+    /* Fit the panel to exactly the 5 newest items; older ones are reached by scrolling */
+    (function () {
+        var visible = 5;
+        var list = document.querySelector(".news-list");
+        var items = list.querySelectorAll(".news-entry");
+        if (items.length <= visible) return;
+        function fit() {
+            var height =
+                items[visible].getBoundingClientRect().top -
+                items[0].getBoundingClientRect().top;
+            list.style.maxHeight = Math.floor(height) + "px";
+        }
+        fit();
+        window.addEventListener("load", fit);
+        window.addEventListener("resize", fit);
+    })();
+</script>

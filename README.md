@@ -119,6 +119,17 @@ summary: "One or two sentences."     # optional; the first paragraph is used wit
 
 ---
 
+## Updating Content
+
+Most content lives in `_data/`:
+
+- `news.yml`: news items, newest first. The Home page shows 5 and scrolls for the rest.
+- `themes.yml`: research themes on the Home and Research pages.
+- `projects.yml`: project cards on the Research page.
+- `team_members.yml`: team members. `website`, `scholar` and `linkedin` are optional and add links under the name. Photos are cropped to the same portrait shape automatically.
+
+---
+
 ## Technologies
 
 - Jekyll

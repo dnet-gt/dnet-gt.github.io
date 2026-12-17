@@ -2,6 +2,8 @@
   photo: bert-lagaisse.jpg
   role: head
   info: Professor
+  website: https://distrinet.cs.kuleuven.be/people/BertLagaisse
+  linkedin: https://www.linkedin.com/in/bert-lagaisse-24b7271
   # email: bert.lagaisse@kuleuven.be
   number_educ: 4
   education1: Associate professor <a href="https://www.kuleuven.be/wieiswie/en/unit/regional/51267666">Faculty of Engineering Technology at KU Leuven Group T</a>
@@ -13,6 +15,9 @@
   photo: dave-singelee.jpg
   role: head
   info: Professor
+  website: https://sites.google.com/site/davesingelee
+  scholar: https://scholar.google.com/citations?user=ekrwosIAAAAJ
+  linkedin: https://www.linkedin.com/in/davesingelee
   # email: dave.singelee@kuleuven.be
   number_educ: 2
   education1: Associate professor <a href="https://www.kuleuven.be/wieiswie/en/unit/regional/51267666">Faculty of Engineering Technology at KU Leuven Group T</a>
@@ -22,6 +27,9 @@
   photo: pooya-rostami.jpg
   role: postdoc
   info: Postdoctoral researcher
+  website: https://pooya-rostami.github.io/
+  scholar: https://scholar.google.com/citations?user=FRhphAoAAAAJ
+  linkedin: https://www.linkedin.com/in/pooya-rostami
   # email: pooya.rostamimazrae@kuleuven.be
   number_educ: 2
   education1: PhD at <a href="https://web.umons.ac.be/en/">University of Mons</a>
@@ -42,6 +50,8 @@
   photo: toon-dehaene.jpg
   role: phd
   info: PhD student
+  website: https://distrinet.cs.kuleuven.be/people/ToonDehaene
+  linkedin: https://www.linkedin.com/in/toon-dehaene
   # email: email
   number_educ: 1
   education1: MSc at <a href="https://international.au.dk/">Aarhus University</a>
@@ -51,6 +61,7 @@
   photo: tianyu-li.jpg
   role: phd
   info: PhD student
+  website: https://distrinet.cs.kuleuven.be/people/TianyuLi
   # email: email
   number_educ: 1
   education1: MSc at <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a>
@@ -60,6 +71,9 @@
   photo: chaomeng-lu.jpg
   role: phd
   info: PhD student
+  website: https://distrinet.cs.kuleuven.be/people/ChaomengLu
+  scholar: https://scholar.google.com/citations?user=M9jv8xQAAAAJ
+  linkedin: https://www.linkedin.com/in/chaomeng-lu-ba118124b
   # email: email
   number_educ: 1
   education1: MSc at <a href="https://international.ncst.edu.cn/">North China University of Science and Technology</a>
@@ -69,6 +83,7 @@
   photo: nelly-zurabyan.jpg
   role: phd
   info: PhD student
+  website: https://distrinet.cs.kuleuven.be/people/NelliZurabyan
   # email: email
   number_educ: 1
   education1: MSc at <a href="https://www.ysu.am/en">Yerevan State University</a>
@@ -78,6 +93,8 @@
   photo: seppe-wyns.jpg
   role: phd
   info: PhD student
+  website: https://distrinet.cs.kuleuven.be/people/SeppeWyns
+  linkedin: https://www.linkedin.com/in/seppe-wyns
   # email: email
   number_educ: 1
   education1: MSc at <a href="https://www.vub.be/en">VUB</a>
@@ -87,6 +104,9 @@
   photo: vivian-tsang.jpg
   role: phd
   info: PhD student
+  website: https://distrinet.cs.kuleuven.be/people/VivianTsang
+  scholar: https://scholar.google.com/citations?user=2pLBIBAAAAAJ
+  linkedin: https://www.linkedin.com/in/vivian-tsang-2b9307210
   # email: email
   number_educ: 1
   education1: MSc at <a href="https://www.kuleuven.be/campussen/campus-groep-t-leuven">KU Leuven Group T</a>
@@ -96,6 +116,7 @@
   photo: mohammad-pishdar.jpg
   role: phd
   info: PhD student
+  website: https://distrinet.cs.kuleuven.be/people/MohammadPishdar
   # email: email
   number_educ: 1
   education1: MSc at <a href="https://basu.ac.ir/en/">Bu-Ali Sina University</a>
@@ -105,6 +126,8 @@
   photo: ratnaker-gautam.png
   role: phd
   info: PhD student
+  website: https://distrinet.cs.kuleuven.be/people/RatnakerGautam
+  linkedin: https://www.linkedin.com/in/ratnaker-gautam-8ba000279
   # email: email
   number_educ: 2
   education1: MSc at <a href="https://www.qmul.ac.uk/">Queen Mary University of London</a>
@@ -114,6 +137,7 @@
   photo: gangsong-zhou.jpg
   role: phd
   info: PhD student
+  website: https://distrinet.cs.kuleuven.be/people/GangsongZhou
   # email: email
   number_educ: 2
   education1: MSc at <a href="https://www.birmingham.ac.uk/">University of Birmingham</a>

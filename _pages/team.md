@@ -56,16 +56,15 @@ Jump to:
 {% endif %}
 
 <div class="col-sm-6 clearfix" style="margin-bottom: 25px;">
-  <img
-    src="{{ '/images/teampic/' | append: member.photo | relative_url }}"
-    class="img-responsive"
-    width="25%"
-    style="float: left; margin-right: 15px;"
-  />
+  {% include team-photo.html member=member %}
 
   <h4>{{ member.name }}</h4>
 
   <i>{{ member.info }}</i>
+
+  {% if member.website or member.scholar or member.linkedin %}
+  {% include team-links.html member=member %}
+  {% endif %}
 
   <ul style="overflow: hidden;">
     {% for i in (1..member.number_educ) %}
@@ -144,12 +143,7 @@ Jump to:
 {% endif %}
 
 <div class="col-sm-6 clearfix" style="margin-bottom: 25px;">
-  <img
-    src="{{ '/images/teampic/' | append: member.photo | relative_url }}"
-    class="img-responsive"
-    width="25%"
-    style="float: left; margin-right: 15px;"
-  />
+  {% include team-photo.html member=member %}
 
   <h4>{{ member.name }}</h4>
 
